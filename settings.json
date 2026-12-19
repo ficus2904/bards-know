@@ -241,6 +241,10 @@
                 "select": "gemini-4-hydrogen"
             },
             {
+                "text": "Helium",
+                "select": "gemini-helium"
+            },
+            {
                 "text": "Flash 2.5 (с поиском)",
                 "select": "gemini-2.5-flash"
             },
